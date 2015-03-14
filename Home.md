@@ -1,0 +1,1 @@
+Welcome to the TeXworks wiki! Here you can find some useful tips and tricks for using TeXworks, as well as information regarding building TeXworks on different platforms.
