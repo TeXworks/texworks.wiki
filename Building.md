@@ -10,13 +10,15 @@ For Mac users, see the page about [building on Mac OS X using Homebrew](Building
 
 If you not only want to build TeXworks, but also package it to share with others, have a look at the file [PACKAGING](http://code.google.com/p/texworks/source/browse/trunk/PACKAGING) in the source tree.
 
+_Note: The procedure below uses `git clone` to download the source code. This is the recommended procedure if you want to work on the source code or if you want to stay up to date with the latest changes of the code. If you only want to build TeXworks once, you can save bandwidth by downloading and unpacking the sources from [GitHub](https://github.com/TeXworks/texworks)._
+
 # Fedora #
 ## Fedora 9 ##
 
 ```
 # yum install poppler-devel qt4-devel hunspell-devel
-$ svn checkout http://texworks.googlecode.com/svn/trunk/ texworks-read-only
-$ cd texworks-read-only
+$ git clone https://github.com/TeXworks/texworks.git
+$ cd texworks
 $ mkdir build
 $ cd build
 $ cmake ..
@@ -30,9 +32,9 @@ $ ./texworks
 
 ```
 $ sudo yum groupinstall x-software-development development-tools
-$ sudo yum install subversion poppler-devel poppler-qt4-devel qt-devel hunspell-devel dbus-devel
-$ svn checkout http://texworks.googlecode.com/svn/trunk/ texworks-read-only
-$ cd texworks-read-only
+$ sudo yum install git poppler-devel poppler-qt4-devel qt-devel hunspell-devel dbus-devel
+$ git clone https://github.com/TeXworks/texworks.git
+$ cd texworks
 $ mkdir build
 $ cd build
 $ cmake ..
@@ -45,9 +47,9 @@ $ ./texworks
 # Ubuntu & Debian #
 
 ```
-$ sudo aptitude install build-essential subversion libpoppler-qt4-dev libhunspell-dev libdbus-1-dev liblua5.1-0-dev zlib1g-dev
-$ svn checkout http://texworks.googlecode.com/svn/trunk/ texworks-read-only
-$ cd texworks-read-only
+$ sudo aptitude install build-essential git libpoppler-qt4-dev libhunspell-dev libdbus-1-dev liblua5.1-0-dev zlib1g-dev
+$ git clone https://github.com/TeXworks/texworks.git
+$ cd texworks
 $ mkdir build
 $ cd build
 $ cmake ..
@@ -90,8 +92,8 @@ dbus
 
 Then run
 ```
-svn checkout http://texworks.googlecode.com/svn/trunk/ texworks-read-only
-cd texworks-read-only
+$ git clone https://github.com/TeXworks/texworks.git
+$ cd texworks
 mkdir build
 cd build
 cmake ..
