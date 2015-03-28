@@ -4,11 +4,11 @@ _If you have corrections, additions, or updates to the instructions given below 
 
 Building TeXworks on typical GNU/Linux systems is fairly straightforward. You just need standard build tools (gcc, make, cmake, etc.), and the development files (not just runtime libraries) for Qt4, poppler, hunspell, and dbus. The exact set of packages needed will depend how your distribution arranges things; some examples are given here.
 
-For Windows users wanting to try a build, see the page about installing and [using the MinGW tools](BuildingOnWindowsMinGW.md). Thanks to Alain Delmotte and Tomek for their help in researching, testing, and documenting the Windows build procedure.
+For Windows users wanting to try a build, see the page about installing and [using the MinGW tools](../Building on Windows (MinGW)). Thanks to Alain Delmotte and Tomek for their help in researching, testing, and documenting the Windows build procedure.
 
-For Mac users, see the page about [building on Mac OS X using Homebrew](BuildingOnMacOSXHomebrew.md). Thanks to Charlie Sharpsteen for researching and documenting this Mac OS X build procedure.
+For Mac users, see the page about [building on Mac OS X using Homebrew](../Building on Mac OS X (Homebrew)). Thanks to Charlie Sharpsteen for researching and documenting this Mac OS X build procedure.
 
-If you not only want to build TeXworks, but also package it to share with others, have a look at the file [PACKAGING](http://code.google.com/p/texworks/source/browse/trunk/PACKAGING) in the source tree.
+If you not only want to build TeXworks, but also package it to share with others, have a look at the file [PACKAGING](https://github.com/TeXworks/texworks/blob/master/PACKAGING) in the source tree.
 
 _Note: The procedure below uses `git clone` to download the source code. This is the recommended procedure if you want to work on the source code or if you want to stay up to date with the latest changes of the code. If you only want to build TeXworks once, you can save bandwidth by downloading and unpacking the sources from [GitHub](https://github.com/TeXworks/texworks)._
 
