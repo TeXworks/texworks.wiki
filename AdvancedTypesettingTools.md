@@ -12,8 +12,10 @@ Note that the procedures here are intended for expert users who know what they a
 The typesetting tools can be edit via the "Preferences" dialog. To open it, click on "Preferences..." in the "Edit" menu. Then, click on the "Typesetting" tab at the top. The tools list (and the corresponding buttons) is located in the bottom. To add new tools, click on the button labeled "+". To remove a tool, select it and click on the button labeled "-". To edit a tool, select it and click on the "Edit..." button.
 
 In the "Tool Configuration" dialog, you can specify a name, a program, and a list of arguments. In the list of arguments, you can use the following variables that get expanded just before the tool is started:
-| $synctexoption | expands to "-synctex=1" if your tools support SyncTeX |
+
+| option | description |
 |:---------------|:------------------------------------------------------|
+| $synctexoption | expands to "-synctex=1" if your tools support SyncTeX |
 | $fullname | expands to the full name of your root document (e.g. rootfile.tex) |
 | $basename | expands to the name (without extension) of your root document (e.g. rootfile) |
 | $suffix | expands to the extension of your root document (e.g. tex) |
