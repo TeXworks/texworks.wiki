@@ -15,6 +15,7 @@ Translation files are named with a two-letter language code such as "de" (German
 In the TeXworks source code, translations live in several directories:
   * `trans` contains the translations belonging to the core of TeXworks
   * `modules/QtPDF/trans` contains the translations belonging to QtPDF, the library responsible for handling `.pdf` files
+  * several [other special locations](#additional-translatable-strings) described below
 
 _In the following, we will describe how to deal with the TeXworks core translations. Translating other parts should work analogously._
 
@@ -34,3 +35,12 @@ Finally, use the File/Release command within Linguist to generate a compiled `.q
 For your translation to be loaded by TeXworks, you need to put the `.qm` file in the `translations` folder (in the TeXworks [resources folder](TipsAndTricks), alongside others such as templates and completion files); then re-start the TeXworks application.
 
 Once you are satisfied with your work we'd be happy to include it in TeXworks. You can create a pull request on GitHub, link the .ts file to a new [issue](/TeXworks/texworks/issues), or send it to the [mailing list](http://tug.org/mailman/listinfo/texworks) to let us know of your contribution.
+
+# Additional translatable strings #
+
+In addition to the main `.ts` files, there are a number of other files that include translatable strings. These are used mostly for the integration with the operating system, e.g. in installers, and can be found in the following files:
+  * `texworks.appdata.xml`: an XML file used on *nix systems. It includes a translatable `<summary>` and `<description>`
+  * `texworks.desktop`: also used on *nix systems. It includes a translatable `GenericName` and `Comment` (which should match the `<summary>` in `texworks.appdata.xml`)
+  * `win32/texworks-setup-script.iss`: source file for the Windows setup. It includes a translatable `CreateFileAssoc` field
+
+The format of these files varies, but should be obvious by looking at the already translated strings.
