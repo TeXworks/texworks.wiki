@@ -1,4 +1,4 @@
-This page defines ``magic'' comments that are ignored by TeX but provide TeXworks with valuable information about the source file.
+This page defines "magic" comments that are ignored by TeX but provide TeXworks with valuable information about the source file.
 
 ## Defining a root file ##
 
@@ -43,3 +43,13 @@ In addition to the automatically detected commands, you can add a custom bookmar
 %: My bookmark label
 ```
 into the source code at the appropriate location.
+
+## Using the "Insert Citations" feature ##
+
+To use the "Insert Citations..." dialog (from the Edit menu), you need to tell TeXworks which BiBTeX files to parse and display in the dialog. For now, they are not taken automatically from a `\bibliography` statement to allow splitting a document across many source files, using packages that redefine/rename that command, etc.
+
+To specify the BiBTeX files TeXworks should display in the "Insert Citations" dialog, add the following line at the beginning of the TeX file:
+```
+% !TEX bibfile = file.bib
+```
+Instead of a single file, you can also specify a comma-separated list of several files, e.g. `file1.bib, file2.bib`.
