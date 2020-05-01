@@ -26,7 +26,7 @@ To create a new `.ts` file for a particular language, run `lupdate` on the `TeXw
     lupdate TeXworks_trans.pro -ts TeXworks_de.ts
 ```
 
-The same command is used to _update_ the `.ts` file when there are changes in the TeXworks source. This allows you to keep all your existing translation work, and just add or modify strings for any changed parts of the user interface.
+The same command is used to _update_ the `.ts` file when there are changes in the TeXworks source. (Alternatively, you can run `make UpdateTranslations` if you built TeXworks from source.) This allows you to keep all your existing translation work, and just add or modify strings for any changed parts of the user interface.
 
 Use Qt Linguist to edit the `.ts` file, adding translations. Note that Linguist can show the source code where the string is used, which may be helpful in understanding the context if it is not immediately clear. It also "remembers" your translations, so that if the same string occurs again, it can suggest the same translation.
 
