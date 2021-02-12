@@ -8,13 +8,20 @@ This page documents some helpful features included in the TeXworks sources that 
 
 ## Locating and customizing TeXworks resources ##
 
-TeXworks comes with a lot of customziable configurations and templates, most notably [CodeCompletion](CodeCompletion.md), syntax highlighting and sectioning commands. All these are stored in plain text files in sub-directories of the TeXworks' resource directory. Depending on your operating system this directory is located in different locations:
+TeXworks comes with a lot of customziable configurations and templates, most notably [CodeCompletion](CodeCompletion.md), syntax highlighting and sectioning commands. All these are stored in plain text files in sub-directories of the TeXworks' resource directory. Depending on your operating system this directory is located in different (standardized) locations:
 
-| Windows XP    | `C:\Documents and Settings\<username>\TeXworks\` |
-|:--------------|:-------------------------------------------------|
-| Windows Vista | `C:\Users\<username>\TeXworks\` (?) |
-| GNU/Linux     | `~/.TeXworks/` |
-| Mac OS X      | `~/Library/TeXworks/` |
+| OS        | Path                                               |
+|-----------|----------------------------------------------------|
+| Windows   | `C:\Users\<username>\AppData\Roaming\TUG\TeXworks` |
+| GNU/Linux | `~/.local/share/TUG/TeXworks`                      |
+| macOS     | `~/Library/Application Support/TUG/TeXworks`       |
+
+Up until TeXworks 0.6.5, the following (non-standard) directories were used:
+| OS        | Path (until 0.6.5)              |
+|-----------|---------------------------------|
+| Windows   | `C:\Users\<username>\TeXworks\` |
+| GNU/Linux | `~/.TeXworks/`                  |
+| Mac OS X  | `~/Library/TeXworks/`           |
 
 _Note: These are the standard settings. If you use a non-English version of your operating system or if you have changed the system's configuration the path on your system may differ._
 
