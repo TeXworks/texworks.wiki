@@ -28,7 +28,7 @@ make
 # Ubuntu & Debian #
 
 ```
-sudo apt install g++ git liblua5.3-dev libpoppler-qt5-dev libpoppler-private-dev make poppler-data qtbase5-dev qtdeclarative5-dev qtscript5-dev qttools5-dev qttools5-dev-tools zlib1g-dev
+sudo apt install cmake g++ git libhunspell-dev liblua5.3-dev libpoppler-qt5-dev libpoppler-private-dev make poppler-data qtbase5-dev qtdeclarative5-dev qtscript5-dev qttools5-dev qttools5-dev-tools zlib1g-dev
 git clone https://github.com/TeXworks/texworks.git
 cd texworks
 mkdir build
