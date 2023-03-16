@@ -18,7 +18,7 @@ You can also customize your `.zshrc` accordingly, but that may conflict with hom
 sudo port install hunspell lua53 poppler-qt5 qt5-qtbase qt5-qtdeclarative qt5-qtscript qt5-qttools
 ```
 `lua53` is the latest version provided for arm64.
-* In the terminal, `cd` to the textworks source root directory and execute
+* In the terminal, `cd` to the TeXworks source root directory and execute
 ```
 mkdir build
 cd build
@@ -43,7 +43,7 @@ brew install hunspell poppler-qt5 lua qt@5
 brew link --force poppler-qt5
 ```
 There is no `poppler-qt6`.
-* In the terminal, `cd` to the textworks source root directory and execute
+* In the terminal, `cd` to the TeXworks source root directory and execute
 ```
 mkdir build
 cd build
