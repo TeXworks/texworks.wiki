@@ -22,7 +22,7 @@ sudo port install hunspell lua53 poppler-qt5 qt5-qtbase qt5-qtdeclarative qt5-qt
 ```
 mkdir build
 cd build
-cmake -DCMAKE_OSX_ARCHITECTURES="arm64" -DLUA_VERSION_STRING="53" .. 
+cmake -DCMAKE_OSX_ARCHITECTURES="arm64" -DLUA_VERSION_STRING="53"  -DCMAKE_PREFIX_PATH="/usr/local/opt/qt5" .. 
 make -j
 make test
 ```
