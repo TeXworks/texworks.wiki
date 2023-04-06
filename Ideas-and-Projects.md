@@ -10,6 +10,7 @@ If you don't have experience with C++/programming but want to help the project i
 
 _Note: Please don't add your own ideas in the comments section. Instead, open a new issue or drop us a note on the [mailing list](http://tug.org/mailman/listinfo/texworks) to keep this page organized._
 
+_Note: the term "module" below refers to logical code units. It does not refer to the C++20 module components.
 
 
 ### Dialog to insert control data ###
@@ -87,7 +88,7 @@ TeXworks supports a variety of encodings through Qt, but not method is currently
   * Related issues: [issue 130](/TeXworks/texworks/issues/130), [issue 371](/TeXworks/texworks/issues/371)
 
 ### Dynamically callabel scripts ###
-Currently, scripts in TeXworks only support a very linear control flow: once they are started, they have to run to the end before control is returned to the main application. While this is useful for many simple or linear tasks, it keeps scripting from unfolding its full potential. The aim of this project is to implement the possibility for script functions to be called dynmically. On the one hand, this would enable scripts to call functions of other scripts, thereby opening the possibility to build and use "script function libraries". On the other hand, this would allow (with some hacking of Qt's meta-object-system) for scripts to respond to Qt signals, which in turn would open the road for script-based toolbar icons, symbol palettes, etc.
+Currently, scripts in TeXworks only support a very linear control flow: once they are started, they have to run to the end before control is returned to the main application. While this is useful for many simple or linear tasks, it keeps scripting from unfolding its full potential. The aim of this project is to implement the possibility for script functions to be called dynamically. On the one hand, this would enable scripts to call functions of other scripts, thereby opening the possibility to build and use "script function libraries". On the other hand, this would allow (with some hacking of Qt's meta-object-system) for scripts to respond to Qt signals, which in turn would open the road for script-based toolbar icons, symbol palettes, etc.
 
   * Difficulty: challenging
   * Time: long
