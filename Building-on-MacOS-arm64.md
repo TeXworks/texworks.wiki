@@ -5,12 +5,15 @@ If you want to contribute to the project, please visit the [official repository]
 There are two exclusive possibilities, either with MacPorts or Homebrew: pick the one that works...
 Anyways, both need building tools:
 ## Xcode
-Install the official Apple developer tools. In the Mac AppStore, search `Xcode`. 
+Install the official Apple developer tools. In the Mac AppStore, search `Xcode`.
+## CMake
+You install `CMake` from [https://cmake.org/download/](the official repository).
+Make sure you download a `universal` archive.
 ## Macports
 *  install `macports` for [macOS Ventura v13](https://github.com/macports/macports-base/releases/download/v2.8.1/MacPorts-2.8.1-13-Ventura.pkg)
 * Open a terminal and execute command
 ```
-export PATH="/opt/local/bin:/opt/local/sbin:$PATH"
+export PATH="/opt/local/bin:/opt/local/sbin:/usr/local/bin:$PATH"
 ```
 You can also customize your `.zshrc` accordingly, but that may conflict with homebrew.
 * install the required libraries (it may take a while) with terminal command
@@ -22,7 +25,7 @@ sudo port install hunspell lua53 poppler-qt5 qt5-qtbase qt5-qtdeclarative qt5-qt
 ```
 mkdir build
 cd build
-cmake -DCMAKE_OSX_ARCHITECTURES="arm64" -DLUA_VERSION_STRING="53" .. 
+cmake -DCMAKE_OSX_ARCHITECTURES="arm64"  -DQT_DEFAULT_MAJOR_VERSION=5 -DLUA_VERSION_STRING="53" .. 
 make -j
 make test
 ```
@@ -53,5 +56,8 @@ make test
 ```
 Beware that `Qt` version is explicitly given. It may have changed.
 * This creates `TeXworks.app` that you can move and launch. Remember that running two `TeXworks` concurrently may sometimes cause unexpected results.
+
 ## Problems
 If you install [anaconda](https://www.anaconda.com), it can take precedence over Macports or homebrew. To avoid this, you can run `conda deactivate` before launching `cmake` and `make`.
+
+If you plan to use an IDE, be sure to use an `arm64` compliant configuration.
