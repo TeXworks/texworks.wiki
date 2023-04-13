@@ -20,7 +20,7 @@ You can also customize your `.zshrc` accordingly, but that may conflict with hom
 ```
 sudo port install hunspell lua53 poppler-qt5 qt5-qtbase qt5-qtdeclarative qt5-qtscript qt5-qttools
 ```
-`lua53` is the latest version provided for arm64.
+`lua53` is the latest version provided for arm64. It may take a while and you will have to press the `enter` key multiple times.
 * In the terminal, `cd` to the TeXworks source root directory and execute
 ```
 mkdir build
