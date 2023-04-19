@@ -1,1 +1,0 @@
-Some tips and tricks to start developing for `TeXworks`.
