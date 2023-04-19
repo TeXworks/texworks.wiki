@@ -6,7 +6,12 @@ Building TeXworks on typical GNU/Linux systems is fairly straightforward. You ju
 
 For Windows users wanting to try a build, see the page about installing and [using the MinGW tools](Building-on-Windows-(MinGW)). Thanks to Alain Delmotte and Tomek for their help in researching, testing, and documenting the Windows build procedure.
 
-For Mac users, see the page about [building on Mac OS X using Homebrew](Building-on-Mac-OS-X-(Homebrew)). Thanks to Charlie Sharpsteen for researching and documenting this Mac OS X build procedure.
+For Mac users, see the pages
+
+* [building on macOS using Homebrew](Building-on-macOS-(Homebrew)),
+ Thanks to Charlie Sharpsteen for researching and documenting this macOS build procedure.
+* [building on macOS arm64](Building-on-macOS-arm64),
+ Thanks to Jérôme Laurens for researching and documenting this macOS build procedure.
 
 If you not only want to build TeXworks, but also package it to share with others, have a look at the file [PACKAGING](https://github.com/TeXworks/texworks/blob/master/PACKAGING) in the source tree.
 
