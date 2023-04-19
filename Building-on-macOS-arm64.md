@@ -1,7 +1,7 @@
 These instructions are for Macs running Apple Silicon processors (M1, M2...). Command lines are executed in a terminal running in normal arm64 mode (the command `uname -m` returns `arm64`)
 # TeXworks sources
 If you want to contribute to the project, please visit the [official repository](https://github.com/TeXworks/texworks), otherwise just [download the code](https://github.com/TeXworks/texworks/archive/refs/heads/main.zip), expand the `zip` archive and move the source folder to the correct location.
-# MacOS Ventura 13 (2023/03/16)
+# macOS Ventura 13 (2023/03/16)
 There are two exclusive possibilities, either with MacPorts or Homebrew: pick the one that works...
 Anyways, both need building tools:
 ## Xcode
