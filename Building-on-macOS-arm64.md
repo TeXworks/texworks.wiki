@@ -58,6 +58,6 @@ Beware that `Qt` version is explicitly given. It may have changed.
 * This creates `TeXworks.app` that you can move and launch. Remember that running two `TeXworks` concurrently may sometimes cause unexpected results.
 
 ## Problems
-If you install [anaconda](https://www.anaconda.com), it can take precedence over Macports or homebrew. To avoid this, you can run `conda deactivate` before launching `cmake` and `make`.
+If you install [anaconda](https://www.anaconda.com), it can take precedence over Macports or homebrew. Whereas the build succeeds in appearance, the resulting application may be unbearably slow in some circumstances. To avoid this, you can run `conda deactivate` just before launching `cmake` and `make`.
 
 If you plan to use an IDE, be sure to use an `arm64` compliant configuration.
