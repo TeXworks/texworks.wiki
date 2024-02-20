@@ -21,14 +21,6 @@ TeXworks can be controlled by special "%!TEX" [[control strings|TipsAndTricks]] 
   * Related issues: [issue 70](/TeXworks/texworks/issues/70)
 
 
-### SyncTeX module ###
-Currently, SyncTeX is integrated tightly into the editor and previewer code. For this project, it should be refactored into a module of its own with a well-defined interface to the editor and previewer. That would also make it possible to sync with external programs. Before coding, you can [discuss the design and implementation](https://github.com/TeXworks/texworks/discussions/1007).
-
-  * Difficulty: easy-intermediate
-  * Time: short
-  * Prerequisites: C++
-  * Related issues: [issue 36](/TeXworks/texworks/issues/36), [issue 188](/TeXworks/texworks/issues/188), [issue 412](/TeXworks/texworks/issues/412)
-
 ### Spellchecker module ###
 Currently, the spellchecker [Hunspell](http://hunspell.sourceforge.net/) is integrated tightly into the editor (and some other parts of the code). The purpose of this project is to refactor it into a module of its own with a well-defined interface to the editor. This makes it easy to support other/multiple spell checking backends (e.g., [Enchant](http://www.abisource.com/projects/enchant/)) or to add other nifty features (such as multiple dictionaries, a spell checking dialog, etc.). Before coding, you can [discuss the design and implementation](https://github.com/TeXworks/texworks/discussions/1008).
 
