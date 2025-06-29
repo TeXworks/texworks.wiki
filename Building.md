@@ -20,14 +20,12 @@ _Note: The procedure below uses `git clone` to download the source code. This is
 # Fedora #
 
 ```
-sudo yum install cmake git make hunspell-devel lua-devel poppler-data poppler-qt5-devel qt5-qtbase-devel qt5-qtdeclarative-devel qt5-qtscript-devel qt5-qttools-static zlib-devel
+sudo yum install install cmake git make hunspell-devel lua-devel poppler-data poppler-qt6-devel qt6-qtbase-devel qt6-qtdeclarative-devel qt6-qt5compat-devel qt6-qttools-devel zlib-devel
 git clone https://github.com/TeXworks/texworks.git
 cd texworks
-mkdir build
-cd build
-cmake ..
-make
-./texworks
+cmake -B build -S .
+cmake --build build
+build/texworks
 ```
 
 # Ubuntu & Debian #
