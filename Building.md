@@ -43,17 +43,15 @@ make
 
 Another option is to use the [Ubuntu package repository](https://launchpad.net/~texworks/+archive/ppa), thus avoiding the need to compile from source.
 
-# OpenSUSE #
+# OpenSUSE (Tumbleweed) #
 
 ```
-sudo zypper install cmake dbus-1-devel git hunspell-devel libpoppler-qt5-devel libqt5-qtbase-devel libqt5-qtdeclarative-devel libqt5-qtscript-devel libqt5-qttools-devel lua-devel make poppler-data zlib-devel
+sudo zypper install cmake dbus-1-devel git hunspell-devel libpoppler-qt6-devel qt6-base-devel qt6-declarative-devel qt6-qt5compat-devel qt6-uitools-devel qt6-linguist-devel lua54-devel make poppler-data zlib-devel
 git clone https://github.com/TeXworks/texworks.git
 cd texworks
-mkdir build
-cd build
-cmake ..
-make
-./texworks
+cmake -B build -S .
+cmake --build build
+build/texworks
 ```
 
 # Slackware #
