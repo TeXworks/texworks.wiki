@@ -1,0 +1,1 @@
+TeXworks generally uses the (color) settings of your operating system. In addition, stylesheets can be used to customize the appearance. There is an [excellent guide](https://github.com/ezellohar/texworks-dark-theme/wiki) by user ezellohar on using stylesheet.
