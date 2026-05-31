@@ -43,6 +43,29 @@ make
 
 Another option is to use the [Ubuntu package repository](https://launchpad.net/~texworks/+archive/ppa), thus avoiding the need to compile from source.
 
+# EL-based (RHEL/AlmaLinux/Rocky Linux/CentOS Stream/Oracle Linux/...) #
+Adapted from a report by d1nuc0m
+## EL9 ##
+```
+sudo dnf config-manager --set-enabled crb
+sudo dnf install cmake git make hunspell-devel lua-devel poppler-data poppler-qt5-devel qt5-qtbase-devel qt5-qtdeclarative-devel qt5-qtscript-devel qt5-qttools-devel qt5-qttools-static urw-base35-fonts zlib-devel
+git clone https://github.com/TeXworks/texworks.git
+cd texworks
+cmake -B build -S . -DQT_DEFAULT_MAJOR_VERSION=5 -DTeXworks_DIC_DIR=/usr/share/myspell
+cmake --build build
+sudo cmake --install build
+```
+
+## EL10 ##
+```
+sudo dnf install cmake git make hunspell-devel lua-devel poppler-data poppler-qt6-devel qt6-qtbase-devel qt6-qtdeclarative-devel qt6-qt5compat-devel qt6-qttools-devel qt6-qttools-static urw-base35-fonts zlib-devel
+git clone https://github.com/TeXworks/texworks.git
+cd texworks
+cmake -B build -S .
+cmake --build build
+sudo cmake --install build
+```
+
 # OpenSUSE (Tumbleweed) #
 
 ```
