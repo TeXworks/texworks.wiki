@@ -78,25 +78,27 @@ build/texworks
 ```
 
 # Slackware #
-
 Adapted from a report by wtx358:
 
-Install the following packages:
+## Slackware15 ##
 ```
-qt
-hunspell
-poppler
-poppler-data
-dbus
+slackpkg install dbus cmake git gcc make hunspell poppler poppler-data qt5 urw-core35-fonts-otf zlib
+slackpkg install nghttp2 brotli cyrus-sasl libarchive lz4 libxml2 guile gc libglvnd fontconfig freetype openjpeg lcms2 mozilla-nss harfbuzz libwebp graphite2 kernel-headers icu4c libX11 libXext libxcb libXau libXdmcp flex
+git clone https://github.com/TeXworks/texworks.git
+cd texworks
+cmake -B build -S . -DQT_DEFAULT_MAJOR_VERSION=5
+cmake --build build
+cmake --install build
 ```
 
-Then run
+## Slackware-current ##
+(as of May 2026)
 ```
-$ git clone https://github.com/TeXworks/texworks.git
-$ cd texworks
-mkdir build
-cd build
-cmake ..
-make
-./texworks
+slackpkg install dbus cmake git gcc make lua hunspell poppler poppler-data qt6 urw-core35-fonts-otf zlib
+slackpkg install nghttp3 ngtcp2 nghttp2 brotli cyrus-sasl libarchive lz4 libxml2 guile gc binutils glibc libglvnd freetype lcms2 fontconfig libX11 harfbuzz openjpeg icu4c libXext libwebp graphite2 libxkbcommon gpgme mozilla-nss libxcb libdeflate libassuan libXau libXdmcp kernel-headers flex libproxy glib2 duktape
+git clone https://github.com/TeXworks/texworks.git
+cd texworks
+cmake -B build -S .
+cmake --build build
+cmake --install build
 ```
